@@ -1,0 +1,233 @@
+/* Mismo punto de vista que la cámara de la escena 3D: 900 de distancia y horizonte al 46 % */
+.mundo {
+  position: absolute;
+  inset: 0;
+  perspective: 900px;
+  perspective-origin: 50% 46%;
+}
+.mundo-origen {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: 0;
+  height: 0;
+  transform-style: preserve-3d;
+}
+.letrero {
+  position: absolute;
+  left: 0;
+  top: 0;
+  text-align: center;
+  transition: opacity 0.6s;
+}
+.letrero h1 {
+  animation:
+    titulo 1s cubic-bezier(0.2, 0.8, 0.3, 1) 0.8s both,
+    levita 7s ease-in-out 1.8s infinite;
+}
+.estacion {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  transform-style: preserve-3d;
+}
+.robot {
+  position: absolute;
+  left: -150px;
+  transform: translateZ(-140px);
+}
+.haz,
+.panel {
+  transform-origin: 50% 100%;
+  transition: transform 0.3s ease-in;
+}
+.activa .haz,
+.activa .panel {
+  transition: transform 0.6s cubic-bezier(0.2, 1.2, 0.4, 1);
+}
+.haz {
+  position: absolute;
+  left: -380px;
+  top: 40px;
+  overflow: visible;
+  transform: translateZ(-139px) scale(0.5, 0);
+}
+.activa .haz {
+  transform: translateZ(-139px) scale(1, 1);
+}
+.haz-brillo {
+  animation: brillo 2.6s ease-in-out infinite;
+}
+.onda {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 7;
+  transform-origin: 380px 120px;
+  animation: onda 2.1s linear infinite both;
+}
+.motas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  transform: translateZ(-60px);
+}
+.motas div {
+  position: absolute;
+  top: 0;
+  width: 0;
+  height: 170px;
+  animation: asciende linear infinite;
+}
+.motas i {
+  display: block;
+  border-radius: 50%;
+}
+
+.panel {
+  position: absolute;
+  left: -400px;
+  bottom: -62px;
+  width: 800px;
+  transform-style: preserve-3d;
+  transform: scale(0.5, 0);
+}
+.activa .panel {
+  transform: scale(1, 1);
+}
+.panel-cuerpo {
+  position: relative;
+  padding: 34px 44px 40px;
+  border: 6px solid var(--color);
+  border-radius: 30px;
+  background: var(--fondo);
+  box-shadow: 0 0 0 10px color-mix(in srgb, var(--color) 25%, transparent);
+  transform-style: preserve-3d;
+  animation: levita 7s ease-in-out infinite;
+}
+.panel-texto {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transform: translateZ(16px);
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.activa .panel-texto {
+  opacity: 1;
+  transition: opacity 0.2s ease-out 0.25s;
+}
+.panel h2 {
+  font-size: 42px;
+  color: var(--encabezado);
+}
+.panel p {
+  font-size: 31px;
+  line-height: 1.36;
+}
+.panel strong {
+  font-weight: 700;
+}
+.activa h2,
+.activa p {
+  animation: escribe 0.75s cubic-bezier(0.4, 0, 0.3, 1) both;
+}
+
+/* Luz de la proyección */
+.pantalla,
+.pantalla > div {
+  position: absolute;
+  inset: 0;
+}
+.pantalla {
+  border-radius: 24px;
+  overflow: hidden;
+}
+.pantalla > .pantalla-lineas {
+  top: -16px;
+  opacity: 0.13;
+  background: repeating-linear-gradient(to bottom, var(--color) 0 3px, transparent 3px 8px);
+  animation: lineas 0.9s linear infinite;
+}
+.pantalla-barrido {
+  animation: barrido 3.4s linear infinite;
+}
+.pantalla-barrido div {
+  position: absolute;
+  inset: auto 0 0;
+  height: 110px;
+  border-bottom: 3px solid var(--color);
+  background: linear-gradient(to top, color-mix(in srgb, var(--color) 40%, transparent), transparent);
+}
+.pantalla > .pantalla-reflejo {
+  inset: -20% auto -20% 0;
+  width: 130px;
+  background: linear-gradient(to right, #fff0, #ffffff38, #fff0);
+  animation: reflejo 5.5s ease-in-out 1s infinite both;
+}
+.pantalla-encendido {
+  background: var(--color);
+  animation: enciende 0.8s linear both;
+}
+.halo {
+  position: absolute;
+  inset: -16px;
+  border: 10px solid var(--color);
+  border-radius: 44px;
+  animation: halo 2.4s ease-in-out infinite;
+}
+.esquina {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+}
+.esquina-a {
+  left: -26px;
+  top: -26px;
+  animation: esqA 2.8s ease-in-out infinite;
+}
+.esquina-b {
+  left: -26px;
+  bottom: -26px;
+  animation: esqB 2.8s ease-in-out infinite;
+}
+.esquina-b svg {
+  transform: scale(1, -1);
+}
+.esquina-c {
+  right: -26px;
+  bottom: -26px;
+  animation: esqC 2.8s ease-in-out infinite;
+}
+.esquina-c svg {
+  transform: scale(-1, -1);
+}
+
+.emblema {
+  position: absolute;
+  right: -66px;
+  top: -58px;
+  transform: translateZ(60px);
+}
+.emblema-bajo {
+  right: -92px;
+  top: -26px;
+  transform: translateZ(60px) scale(0.85);
+}
+.emblema svg {
+  overflow: visible;
+}
+.emblema-brota {
+  animation: brota 0.6s cubic-bezier(0.2, 1.5, 0.4, 1) 0.55s both;
+}
+.emblema-deriva {
+  animation: deriva 4.6s ease-in-out infinite;
+}
+.emblema-orbita {
+  transform-origin: 60px 60px;
+  animation: girar 9s linear infinite;
+}
