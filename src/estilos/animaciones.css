@@ -1,0 +1,383 @@
+@keyframes temblar {
+  25% {
+    transform: translate(2px, -2px);
+  }
+  75% {
+    transform: translate(-2px, 2px);
+  }
+}
+@keyframes polvareda {
+  0% {
+    transform: translateY(40%) scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(10%) scale(1.5);
+    opacity: 0;
+  }
+}
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes aparece {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes destello {
+  from {
+    opacity: 0.6;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes arde {
+  0% {
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes olas {
+  to {
+    transform: translateX(-360px);
+  }
+}
+@keyframes chispa {
+  from {
+    transform: translateY(780px);
+  }
+  to {
+    transform: translateY(-220px);
+  }
+}
+@keyframes suben {
+  from {
+    transform: translateY(900px) scale(0.8);
+  }
+  to {
+    transform: translateY(-900px) scale(1.7);
+  }
+}
+@keyframes bajan {
+  from {
+    transform: translateY(-900px) scale(1.7);
+  }
+  to {
+    transform: translateY(900px) scale(0.8);
+  }
+}
+@keyframes titulo {
+  from {
+    opacity: 0;
+    transform: translateY(90px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes latir {
+  0%,
+  100% {
+    transform: scale(0.7);
+    opacity: 0.2;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.5;
+  }
+}
+@keyframes anuncio {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  18% {
+    opacity: 1;
+    transform: none;
+  }
+  86% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes flota {
+  0%,
+  100% {
+    transform: translateY(2px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+@keyframes parpadeo {
+  0%,
+  93%,
+  100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.1);
+  }
+}
+@keyframes llama {
+  from {
+    transform: scaleY(0.75);
+  }
+  to {
+    transform: scaleY(1.05);
+  }
+}
+@keyframes levita {
+  0%,
+  100% {
+    transform: translateY(0px) rotateX(0deg) rotateY(0deg);
+  }
+  25% {
+    transform: translateY(-9px) rotateX(1.6deg) rotateY(-3.5deg);
+  }
+  50% {
+    transform: translateY(-3px) rotateX(0deg) rotateY(0deg);
+  }
+  75% {
+    transform: translateY(-10px) rotateX(-1.6deg) rotateY(3.5deg);
+  }
+}
+@keyframes escribe {
+  from {
+    clip-path: inset(-10% 100% -10% 0);
+    opacity: 0.2;
+    transform: translateX(-14px);
+  }
+  to {
+    clip-path: inset(-10% -2% -10% 0);
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes lineas {
+  to {
+    transform: translateY(8px);
+  }
+}
+@keyframes barrido {
+  0% {
+    transform: translateY(-100%);
+  }
+  70%,
+  100% {
+    transform: translateY(45%);
+  }
+}
+@keyframes reflejo {
+  0% {
+    transform: translateX(-300px) rotate(16deg);
+  }
+  45%,
+  100% {
+    transform: translateX(1100px) rotate(16deg);
+  }
+}
+@keyframes enciende {
+  0% {
+    opacity: 1;
+  }
+  18% {
+    opacity: 0.25;
+  }
+  30% {
+    opacity: 0.8;
+  }
+  46% {
+    opacity: 0.1;
+  }
+  58% {
+    opacity: 0.45;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes halo {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.012);
+  }
+}
+@keyframes esqA {
+  50% {
+    transform: translate(-9px, -9px);
+  }
+}
+@keyframes esqB {
+  50% {
+    transform: translate(-9px, 9px);
+  }
+}
+@keyframes esqC {
+  50% {
+    transform: translate(9px, 9px);
+  }
+}
+@keyframes onda {
+  0% {
+    transform: translateY(0px) scale(0.05);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-104px) scale(1);
+    opacity: 0;
+  }
+}
+@keyframes asciende {
+  0% {
+    transform: translateY(90px) scale(0.3);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-560px) scale(1);
+    opacity: 0;
+  }
+}
+@keyframes brota {
+  from {
+    transform: scale(0) rotate(-90deg);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes deriva {
+  0%,
+  100% {
+    transform: translateY(5px) rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(4deg);
+  }
+}
+@keyframes brinca {
+  0%,
+  60%,
+  100% {
+    transform: none;
+  }
+  30% {
+    transform: translateY(-9px);
+  }
+}
+@keyframes latido {
+  0%,
+  50%,
+  100% {
+    transform: scale(1);
+  }
+  15% {
+    transform: scale(1.18);
+  }
+  30% {
+    transform: scale(0.96);
+  }
+  40% {
+    transform: scale(1.08);
+  }
+}
+@keyframes barra {
+  from {
+    transform: scaleY(0.45);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes fluye {
+  from {
+    stroke-dashoffset: 26;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes mece {
+  0%,
+  100% {
+    transform: rotate(-7deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+}
+@keyframes titila {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes brillo {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+@keyframes traza {
+  0% {
+    stroke-dashoffset: 50;
+  }
+  30%,
+  85% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -50;
+  }
+}
+@keyframes sube {
+  0%,
+  100% {
+    transform: translate(0px, 5px);
+  }
+  50% {
+    transform: translate(0px, -7px);
+  }
+}
+@keyframes caer {
+  from {
+    transform: translateY(-420px);
+  }
+  to {
+    transform: translateY(620px);
+  }
+}
