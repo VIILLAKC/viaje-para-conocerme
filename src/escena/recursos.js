@@ -35,6 +35,18 @@ const ARCHIVOS = {
 export const imagen = (nombre) => ruta(ARCHIVOS[nombre]);
 export const TEXTURAS = {};
 
+/** Repite la descarga si la red falla un momento: sin todas las imágenes el viaje no puede empezar. */
+async function descargar(cargador, url, intentos = 5) {
+  for (let i = 1; ; i++) {
+    try {
+      return await cargador.loadAsync(url);
+    } catch (error) {
+      if (i === intentos) throw error;
+      await new Promise((listo) => setTimeout(listo, 400 * i));
+    }
+  }
+}
+
 /** Descarga todas las imágenes y las sube a la tarjeta gráfica para que el viaje no dé tirones. */
 export async function cargarTexturas(gl) {
   const cargador = new THREE.TextureLoader();
@@ -42,7 +54,7 @@ export async function cargarTexturas(gl) {
   await Promise.all(
     Object.keys(ARCHIVOS).map(async (nombre) => {
       if (!TEXTURAS[nombre]) {
-        const t = await cargador.loadAsync(imagen(nombre));
+        const t = await descargar(cargador, imagen(nombre));
         t.colorSpace = THREE.SRGBColorSpace;
         t.anisotropy = Math.min(8, detalle);
         TEXTURAS[nombre] = t;
