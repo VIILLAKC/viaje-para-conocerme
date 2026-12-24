@@ -1,0 +1,84 @@
+{
+  "1": {
+    "objetos": [
+      { "imagen": "luna", "x": -760, "y": -70, "ancho": 900, "espera": 0.0, "dura": 8.05, "gira": 0 },
+      { "imagen": "satelite", "x": 520, "y": -190, "ancho": 300, "espera": 2.98, "dura": 4.9, "gira": 0 },
+      { "imagen": "satelite", "x": -560, "y": 260, "ancho": 240, "espera": 5.25, "dura": 4.2, "gira": 0 }
+    ],
+    "cometas": []
+  },
+  "2": {
+    "objetos": [
+      { "imagen": "roca1", "x": 821, "y": 253, "ancho": 310, "espera": 0.0, "dura": 3.83, "gira": 14 },
+      { "imagen": "roca3", "x": -357, "y": 592, "ancho": 241, "espera": 0.27, "dura": 4.53, "gira": 18 },
+      { "imagen": "roca3", "x": -408, "y": 384, "ancho": 209, "espera": 0.54, "dura": 4.25, "gira": 14 },
+      { "imagen": "roca2", "x": 289, "y": -460, "ancho": 229, "espera": 0.81, "dura": 3.48, "gira": 10 },
+      { "imagen": "roca2", "x": 805, "y": -513, "ancho": 311, "espera": 1.08, "dura": 3.32, "gira": 14 },
+      { "imagen": "roca2", "x": -473, "y": -334, "ancho": 423, "espera": 1.35, "dura": 3.45, "gira": 14 },
+      { "imagen": "roca1", "x": 744, "y": -312, "ancho": 345, "espera": 1.62, "dura": 4.35, "gira": 10 },
+      { "imagen": "roca2", "x": 728, "y": 162, "ancho": 223, "espera": 1.89, "dura": 4.42, "gira": 14 },
+      { "imagen": "roca1", "x": 735, "y": 183, "ancho": 477, "espera": 2.16, "dura": 3.83, "gira": 18 },
+      { "imagen": "roca1", "x": 842, "y": -528, "ancho": 239, "espera": 2.43, "dura": 4.29, "gira": 18 },
+      { "imagen": "roca2", "x": 471, "y": -94, "ancho": 307, "espera": 2.7, "dura": 3.73, "gira": 10 },
+      { "imagen": "roca2", "x": -230, "y": 399, "ancho": 276, "espera": 2.98, "dura": 4.28, "gira": 18 },
+      { "imagen": "roca1", "x": -121, "y": 707, "ancho": 450, "espera": 3.25, "dura": 3.64, "gira": 18 },
+      { "imagen": "roca1", "x": 953, "y": 49, "ancho": 520, "espera": 3.52, "dura": 3.0, "gira": 10 },
+      { "imagen": "roca3", "x": -701, "y": -430, "ancho": 268, "espera": 3.79, "dura": 3.48, "gira": 14 },
+      { "imagen": "roca1", "x": 65, "y": 567, "ancho": 447, "espera": 4.06, "dura": 3.81, "gira": 14 },
+      { "imagen": "roca1", "x": 581, "y": -287, "ancho": 390, "espera": 4.33, "dura": 4.19, "gira": 14 },
+      { "imagen": "roca2", "x": -208, "y": -399, "ancho": 382, "espera": 4.6, "dura": 4.34, "gira": 10 },
+      { "imagen": "roca1", "x": 611, "y": -474, "ancho": 488, "espera": 4.87, "dura": 3.79, "gira": 14 },
+      { "imagen": "roca2", "x": 449, "y": -631, "ancho": 465, "espera": 5.14, "dura": 4.5, "gira": 18 },
+      { "imagen": "roca1", "x": -670, "y": -178, "ancho": 371, "espera": 5.41, "dura": 3.32, "gira": 14 },
+      { "imagen": "roca3", "x": -184, "y": -620, "ancho": 387, "espera": 5.68, "dura": 3.07, "gira": 10 }
+    ],
+    "cometas": []
+  },
+  "3": {
+    "objetos": [
+      { "imagen": "luna", "x": 820, "y": 60, "ancho": 620, "espera": 0.35, "dura": 6.65, "gira": 0 },
+      { "imagen": "hielo3", "x": -157, "y": 513, "ancho": 177, "espera": 2.8, "dura": 3.44, "gira": 10 },
+      { "imagen": "hielo1", "x": -852, "y": 43, "ancho": 230, "espera": 3.15, "dura": 3.01, "gira": 14 },
+      { "imagen": "hielo2", "x": 430, "y": -275, "ancho": 252, "espera": 3.5, "dura": 3.76, "gira": 14 },
+      { "imagen": "hielo2", "x": 430, "y": 267, "ancho": 254, "espera": 3.85, "dura": 3.29, "gira": 18 },
+      { "imagen": "hielo2", "x": 499, "y": -396, "ancho": 317, "espera": 4.2, "dura": 4.47, "gira": 10 },
+      { "imagen": "hielo2", "x": 1129, "y": 106, "ancho": 326, "espera": 4.55, "dura": 4.09, "gira": 10 },
+      { "imagen": "hielo2", "x": -1173, "y": -21, "ancho": 157, "espera": 4.9, "dura": 4.21, "gira": 10 },
+      { "imagen": "hielo3", "x": -340, "y": -297, "ancho": 169, "espera": 5.25, "dura": 3.7, "gira": 14 },
+      { "imagen": "hielo2", "x": 355, "y": -506, "ancho": 312, "espera": 5.6, "dura": 3.29, "gira": 14 },
+      { "imagen": "hielo1", "x": 607, "y": 305, "ancho": 273, "espera": 5.95, "dura": 4.51, "gira": 14 }
+    ],
+    "cometas": [{ "y": 110, "espera": 0.88, "dura": 3.32 }]
+  },
+  "4": {
+    "objetos": [
+      { "imagen": "cristal1", "x": 542, "y": -408, "ancho": 243, "espera": 1.05, "dura": 4.23, "gira": 10 },
+      { "imagen": "cristal2", "x": 847, "y": -523, "ancho": 191, "espera": 1.41, "dura": 4.24, "gira": 18 },
+      { "imagen": "cristal2", "x": 707, "y": -226, "ancho": 233, "espera": 1.77, "dura": 3.96, "gira": 18 },
+      { "imagen": "cristal1", "x": -532, "y": -30, "ancho": 274, "espera": 2.14, "dura": 4.48, "gira": 14 },
+      { "imagen": "hielo1", "x": 60, "y": 395, "ancho": 387, "espera": 2.5, "dura": 2.98, "gira": 10 },
+      { "imagen": "hielo1", "x": 758, "y": -568, "ancho": 175, "espera": 2.86, "dura": 3.32, "gira": 14 },
+      { "imagen": "cristal1", "x": 429, "y": 73, "ancho": 263, "espera": 3.22, "dura": 3.87, "gira": 18 },
+      { "imagen": "hielo1", "x": -795, "y": 378, "ancho": 205, "espera": 3.59, "dura": 4.4, "gira": 14 },
+      { "imagen": "cristal1", "x": -916, "y": 134, "ancho": 208, "espera": 3.95, "dura": 4.43, "gira": 14 },
+      { "imagen": "cristal1", "x": 430, "y": -282, "ancho": 209, "espera": 4.31, "dura": 3.46, "gira": 10 },
+      { "imagen": "cristal2", "x": -236, "y": 603, "ancho": 293, "espera": 4.68, "dura": 3.45, "gira": 10 },
+      { "imagen": "hielo1", "x": -368, "y": 228, "ancho": 393, "espera": 5.04, "dura": 3.99, "gira": 14 },
+      { "imagen": "cristal1", "x": -867, "y": 331, "ancho": 326, "espera": 5.4, "dura": 3.48, "gira": 18 },
+      { "imagen": "cristal1", "x": 597, "y": 355, "ancho": 319, "espera": 5.76, "dura": 3.45, "gira": 18 }
+    ],
+    "cometas": [
+      { "y": 60, "espera": 0.35, "dura": 2.98 },
+      { "y": 300, "espera": 2.98, "dura": 2.45 },
+      { "y": 170, "espera": 5.25, "dura": 2.8 }
+    ]
+  },
+  "5": {
+    "objetos": [
+      { "imagen": "p3", "x": -820, "y": -40, "ancho": 1100, "espera": 0.0, "dura": 5.08, "gira": 0 },
+      { "imagen": "p2", "x": 900, "y": 30, "ancho": 1200, "espera": 1.93, "dura": 5.08, "gira": 0 },
+      { "imagen": "p1", "x": -760, "y": 60, "ancho": 800, "espera": 4.02, "dura": 4.73, "gira": 0 }
+    ],
+    "cometas": []
+  }
+}
